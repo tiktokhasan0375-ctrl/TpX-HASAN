@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=a9fb5b5b-003d-420d-b01b-a610534d600d
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=54891924-3aaf-4baf-9eef-2593268c6d87
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>TpX HASAN</title>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Russo+One&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --g1: #00ff88; --g2: #00cc55; --g3: #006622;
+  --lime: #9dff00; --mint: #00ffd5;
+  --gold1: #ffe600; --gold2: #ff9900;
+  --dark1: #031a0d; --dark2: #010a05;
+  --t: 'Titan One', system-ui, sans-serif;
+  --n: 'Russo One', system-ui, sans-serif;
+  --r: 'Rajdhani', system-ui, sans-serif;
+  --c: #00ff88;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #010804; font-family: var(--r); }
+
+/* Background Game Frame */
+#site-frame {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  border: none; z-index: 1; background: #fff;
+}
+
+/* ---------- PREMIUM GREEN SHELL ---------- */
+#cod {
+  position: fixed; z-index: 999999; width: min(226px, calc(100vw - 12px));
+  touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab;
+  border-radius: 18px; overflow: hidden; color: #fff;
+  background: radial-gradient(200px 130px at 0% 0%, rgba(0,255,136,0.38), transparent 70%), 
+              radial-gradient(190px 130px at 100% 10%, rgba(157,255,0,0.32), transparent 70%), 
+              radial-gradient(160px 110px at 50% 100%, rgba(0,255,213,0.28), transparent 80%), 
+              linear-gradient(180deg, #052112 0%, #020f08 55%, #010603 100%);
+  border: 1.5px solid rgba(0,255,136,0.9);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.95), 0 0 20px rgba(0,255,136,0.45), inset 0 0 18px rgba(0,255,136,0.12);
+  animation: enter .65s cubic-bezier(.2,1.35,.4,1) both, borderGlowGreen 3s ease-in-out infinite;
+  left: 16px; top: 16px;
+}
+#cod:active { cursor: grabbing; }
+@keyframes enter { 0% { transform: translateY(20px) scale(.85); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes borderGlowGreen { 
+  0%, 100% { border-color: rgba(0,255,136,0.95); box-shadow: 0 12px 32px rgba(0,0,0,0.95), 0 0 16px rgba(0,255,136,0.55), inset 0 0 14px rgba(0,255,136,0.15); } 
+  50% { border-color: rgba(157,255,0,0.95); box-shadow: 0 12px 32px rgba(0,0,0,0.95), 0 0 24px rgba(157,255,0,0.65), inset 0 0 18px rgba(157,255,0,0.2); } 
+}
+
+/* Animated Matrix/Cyber Streaks & Scanline */
+.streak { position: absolute; top: -25%; width: 28px; height: 160%; pointer-events: none; opacity: .55; background: linear-gradient(90deg, transparent, rgba(0,255,136,.45), transparent); transform: rotate(25deg) translateX(-140px); animation: streak 3.8s linear infinite; z-index: 1; }
+.streak.s2 { animation-delay: 1.9s; width: 16px; background: linear-gradient(90deg, transparent, rgba(157,255,0,.45), transparent); }
+.scanbar { position: absolute; left: 0; right: 0; height: 2px; top: -10px; pointer-events: none; z-index: 1; background: linear-gradient(90deg, transparent, rgba(0,255,136,0.7), transparent); box-shadow: 0 0 10px #00ff88; animation: scanDown 4.5s linear infinite; }
+@keyframes streak { 0% { transform: rotate(25deg) translateX(-140px); } 100% { transform: rotate(25deg) translateX(340px); } }
+@keyframes scanDown { 0% { top: -5%; opacity: 0; } 15% { opacity: .7; } 85% { opacity: .7; } 100% { top: 105%; opacity: 0; } }
+.in { position: relative; z-index: 2; padding: 6px 7px 7px; }
+
+/* ---------- HEADER ---------- */
+.hdr { position: relative; height: 82px; }
+.tag { position: absolute; left: 2px; top: 3px; font-family: var(--t); font-size: 6.8px; line-height: 1.05; color: var(--lime); transform: rotate(-6deg); text-shadow: 0 0 8px rgba(157,255,0,.95); max-width: 48px; animation: tagPulse 2.4s ease-in-out infinite; }
+@keyframes tagPulse { 0%,100% { transform: rotate(-6deg) scale(1); } 50% { transform: rotate(-4deg) scale(1.06); } }
+.tw { position: absolute; left: 0; right: 0; top: 4px; display: flex; justify-content: center; align-items: flex-start; }
+.tb { position: relative; text-align: center; padding-top: 11px; }
+.crown { position: absolute; left: 50%; top: -3px; width: 22px; margin-left: -11px; filter: drop-shadow(0 0 8px rgba(255,230,0,1)); animation: bob 2.2s ease-in-out infinite; }
+@keyframes bob { 0%,100% { transform: translateY(0) rotate(-3deg) scale(1); } 50% { transform: translateY(-3px) rotate(3deg) scale(1.08); } }
+.wing { flex: none; width: 30px; height: 30px; margin-top: 11px; filter: drop-shadow(0 0 8px rgba(0,255,136,.95)); }
+.wing.l { margin-right: -3px; transform-origin: 100% 80%; animation: flapL 2.4s ease-in-out infinite; }
+.wing.r { margin-left: -3px; transform-origin: 0% 80%; animation: flapR 2.4s ease-in-out infinite; }
+@keyframes flapL { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-10deg) scale(1.05); } }
+@keyframes flapR { 0%,100% { transform: rotate(0); } 50% { transform: rotate(10deg) scale(1.05); } }
+.rifat { display: inline-block; position: relative; font-family: var(--t); font-size: 18px; line-height: 0.95; letter-spacing: 0.6px; background: linear-gradient(180deg, #ffffff 0%, #ccffdd 28%, #00ff88 68%, #009944 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: 0.7px #003314; filter: drop-shadow(0 2px 0 #00220d) drop-shadow(0 0 12px rgba(0,255,136,.9)); animation: titleGlow 2.8s ease-in-out infinite; }
+@keyframes titleGlow { 0%,100% { filter: drop-shadow(0 2px 0 #00220d) drop-shadow(0 0 10px rgba(0,255,136,.85)); } 50% { filter: drop-shadow(0 2px 0 #00220d) drop-shadow(0 0 18px rgba(157,255,0,1)); } }
+.wingo { display: block; margin-top: -1px; font-family: var(--t); font-style: italic; font-size: 15px; line-height: 1; transform: skewX(-8deg); background: linear-gradient(180deg, #ffffff 10%, #ffe600 55%, #ff9900 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: 0.5px #332200; filter: drop-shadow(0 2px 0 #1a1100) drop-shadow(0 0 8px rgba(255,230,0,.85)); }
+.ribbon { position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%); white-space: nowrap; font-family: var(--n); font-size: 8px; letter-spacing: .6px; padding: 3px 13px; color: #eafff2; background: linear-gradient(180deg, #063b1e, #011409); border: 1.2px solid var(--g1); clip-path: polygon(8% 0, 92% 0, 100% 50%, 92% 100%, 8% 100%, 0 50%); box-shadow: 0 0 10px rgba(0,255,136,.65); }
+.ribbon b { color: var(--gold1); font-weight: 700; text-shadow: 0 0 6px rgba(255,230,0,.8); }
+
+/* Decorative Floating Balls Header */
+.num-img-hdr { position: absolute; object-fit: contain; filter: drop-shadow(0 3px 6px rgba(0,0,0,0.85)) drop-shadow(0 0 5px rgba(0,255,136,0.4)); animation: fl 4.2s ease-in-out infinite; }
+.d1 { left: -6px; top: 43px; width: 26px; height: 26px; }
+.d2 { left: 19px; top: 59px; width: 15px; height: 15px; animation-delay: .6s; }
+.d3 { right: 19px; top: 59px; width: 15px; height: 15px; animation-delay: 1.2s; }
+.d4 { right: -6px; top: 41px; width: 28px; height: 28px; animation-delay: .3s; }
+@keyframes fl { 0%,100% { transform: translateY(0) rotate(0) scale(1); } 50% { transform: translateY(-4px) rotate(12deg) scale(1.06); } }
+
+/* ---------- LOCK SCREEN ---------- */
+#lockScreen { position: absolute; top: 82px; left: 0; right: 0; bottom: 0; z-index: 100; background: linear-gradient(180deg, rgba(4,28,15,0.97), rgba(1,10,5,0.99)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; backdrop-filter: blur(8px); transition: opacity 0.35s ease, transform 0.35s ease; padding: 6px 8px; }
+.lock-ico { filter: drop-shadow(0 0 8px rgba(0,255,136,.95)); animation: bob 2s ease-in-out infinite; }
+#lockScreen input { width: 88%; padding: 7px 8px; border-radius: 8px; border: 1.5px solid var(--g1); background: #021209; color: #eafff2; text-align: center; font-family: var(--r); font-weight: 700; font-size: 11.5px; outline: none; letter-spacing: 0.8px; box-shadow: inset 0 0 10px rgba(0,0,0,0.9), 0 0 8px rgba(0,255,136,0.25); transition: border-color .25s, box-shadow .25s; }
+#lockScreen input:focus { border-color: var(--lime); box-shadow: inset 0 0 10px rgba(0,0,0,0.9), 0 0 14px rgba(157,255,0,0.55); }
+#unlockBtn { position: relative; overflow: hidden; width: 88%; padding: 6px 12px; border-radius: 8px; background: linear-gradient(180deg, #00ff88, #009944); color: #011409; border: 1px solid #aaffcc; font-family: var(--n); font-size: 9.5px; cursor: pointer; letter-spacing: 0.8px; box-shadow: 0 4px 14px rgba(0,255,136,0.45); font-weight: 700; transition: transform .15s ease; }
+#unlockBtn::after, #passLinkBtn::after { content: ""; position: absolute; top: 0; left: -80%; width: 50%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.55), transparent); transform: skewX(-25deg); animation: btnShine 2.8s infinite; }
+@keyframes btnShine { 0% { left: -80%; } 35%,100% { left: 140%; } }
+#unlockBtn:active, .tg-btn:active { transform: scale(0.95); }
+.lock-links { display: flex; gap: 5px; width: 88%; }
+.tg-btn { position: relative; overflow: hidden; flex: 1; padding: 5px 4px; border-radius: 7px; color: #fff; font-family: var(--r); font-size: 9.5px; font-weight: 800; cursor: pointer; letter-spacing: 0.3px; transition: transform .15s ease; white-space: nowrap; }
+#passLinkBtn { background: linear-gradient(180deg, #12d66b, #007a33); border: 1px solid #6effa8; box-shadow: 0 3px 10px rgba(18,214,107,0.4); }
+#chanLockBtn { background: linear-gradient(180deg, #00c896, #005c45); border: 1px solid #5cffd6; box-shadow: 0 3px 10px rgba(0,200,150,0.4); }
+#lockMsg { margin: 0; font-size: 9px; font-weight: 700; color: #ff4d6d; height: 11px; font-family: var(--r); text-align: center; }
+
+/* ---------- 3 PANELS ---------- */
+.row { display: grid; grid-template-columns: 1fr 1.08fr 1fr; gap: 3px; margin-top: 4px; align-items: stretch; }
+.oct { clip-path: polygon(12% 0, 88% 0, 100% 7%, 100% 93%, 88% 100%, 12% 100%, 0 93%, 0 7%); }
+.wrapS { filter: drop-shadow(0 0 6px rgba(0,255,213,.55)); transition: transform .3s; }
+.wrapB { filter: drop-shadow(0 0 6px rgba(157,255,0,.55)); transition: transform .3s; }
+.wrapC { filter: drop-shadow(0 0 8px rgba(0,255,136,.65)); }
+.side { padding: 1.2px; height: 100%; }
+.side.s { background: linear-gradient(135deg, #00ffd5, #00997a); }
+.side.b { background: linear-gradient(135deg, #9dff00, #00b341); }
+.sin { height: 100%; padding: 6px 2px 4px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1px; transition: opacity .4s, filter .4s; }
+.s .sin { background: radial-gradient(circle at 50% 20%, rgba(0,255,213,.28), #021d18 78%); }
+.b .sin { background: radial-gradient(circle at 50% 20%, rgba(157,255,0,.28), #072404 78%); }
+.cr { width: 14px; margin-bottom: 1px; }
+.s .cr { filter: drop-shadow(0 0 5px #00ffd5); }
+.b .cr { filter: drop-shadow(0 0 5px #9dff00); }
+.big-t { font-family: var(--t); font-size: 13.5px; line-height: 1; letter-spacing: .3px; background: linear-gradient(180deg, #fff, #7effea); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 1.5px 0 rgba(0,70,60,.95)); }
+.b .big-t { background: linear-gradient(180deg, #fff, #c8ff66); -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 1.5px 0 rgba(30,80,0,.95)); }
+.rng { font-family: var(--n); font-size: 8.5px; color: #b3fff0; letter-spacing: .5px; margin: 1px 0 3px; }
+.b .rng { color: #dcff99; }
+.pill { margin-top: auto; width: 100%; display: flex; align-items: center; justify-content: center; gap: 2px; font-family: var(--r); font-weight: 800; font-size: 6.8px; line-height: 1; padding: 2.5px 1px; border-radius: 5px; border: 1px solid; transition: all .3s; text-align: left; }
+.pill u { text-decoration: none; display: grid; place-items: center; width: 10px; height: 10px; border-radius: 50%; font-size: 6.5px; flex: none; color: #011409; font-weight: 900; }
+.s .pill { color: #00ffd5; border-color: #00ffd5; background: rgba(0,255,213,.16); }
+.s .pill u { background: #00ffd5; }
+.b .pill { color: #aaff00; border-color: #aaff00; background: rgba(157,255,0,.16); }
+.b .pill u { background: #aaff00; }
+.off .sin { opacity: .36; filter: saturate(.25); }
+.on { animation: pulseSide 1.35s ease-in-out infinite; }
+.on .pill { box-shadow: 0 0 10px currentColor; }
+@keyframes pulseSide { 0%,100% { transform: scale(1); } 50% { transform: scale(1.045); } }
+
+/* Center Dial Box */
+.cen { padding: 1.2px; background: linear-gradient(180deg, #9dff00, #00ff88); height: 100%; }
+.cin { height: 100%; padding: 5px 2px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 2px; background: radial-gradient(circle at 50% 45%, rgba(0,255,136,0.16), #021209 80%); }
+.lab { font-family: var(--r); font-weight: 800; font-size: 6.2px; letter-spacing: .4px; color: #99ffcc; white-space: nowrap; }
+.dial { position: relative; width: 48px; height: 48px; }
+.dial svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ring1 { transform: rotate(-90deg); }
+.spin { animation: spin 4s linear infinite; transform-origin: center; }
+.spin-rev { animation: spinRev 6s linear infinite; transform-origin: center; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes spinRev { to { transform: rotate(-360deg); } }
+#pg { stroke: var(--c); filter: drop-shadow(0 0 7px var(--c)); transition: stroke .4s, stroke-dashoffset .3s linear; }
+.dial-img-wrap { position: absolute; inset: 0; display: grid; place-items: center; }
+.dial-img-wrap img { width: 31px; height: 31px; object-fit: contain; filter: drop-shadow(0 0 8px var(--c)); transition: transform .3s cubic-bezier(.2,1.6,.4,1); }
+.dial-img-wrap img.pop { animation: numPop .55s cubic-bezier(.2,1.6,.4,1); }
+@keyframes numPop { 0% { transform: scale(.4) rotate(-25deg); filter: drop-shadow(0 0 18px #fff); } 60% { transform: scale(1.28) rotate(8deg); } 100% { transform: scale(1.08) rotate(0); } }
+.next { display: flex; flex-direction: column; align-items: center; padding: 2px 7px; border: 1px solid var(--g1); background: rgba(2,26,12,.9); clip-path: polygon(8% 0, 92% 0, 100% 20%, 100% 80%, 92% 100%, 8% 100%, 0 80%, 0 20%); box-shadow: 0 0 8px rgba(0,255,136,.45); }
+.next small { font-weight: 800; font-size: 5.8px; letter-spacing: .8px; color: #b3ffda; line-height: 1; }
+.next b { display: flex; align-items: center; gap: 2px; font-family: var(--n); font-weight: 400; font-size: 9.5px; line-height: 1.1; color: var(--gold1); }
+.next svg { width: 8px; height: 8px; }
+
+/* ---------- RECENT RESULTS BAR ---------- */
+.recent { margin-top: 5px; padding: 4px 5px 5px; border: 1px solid rgba(0,255,136,.8); border-radius: 9px; background: linear-gradient(180deg, rgba(4,34,18,.88), rgba(1,14,7,.96)); box-shadow: inset 0 0 12px rgba(0,255,136,.22); }
+.rh { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; font-family: var(--r); font-weight: 800; font-size: 7.2px; letter-spacing: .9px; color: #99ffcc; }
+.rh-l { display: flex; align-items: center; gap: 4px; }
+.rh svg { width: 10px; height: 10px; }
+.live-pill { font-size: 6.2px; padding: 1px 5px; border-radius: 99px; background: rgba(0,255,136,.2); border: 1px solid #00ff88; color: #00ff88; animation: pulseText 1.6s ease-in-out infinite; }
+@keyframes pulseText { 0%,100% { opacity: 1; } 50% { opacity: .55; } }
+.rb { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; }
+.rb img { width: 100%; aspect-ratio: 1; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.85)); }
+.rb img:first-child { animation: popIn .45s cubic-bezier(.2,1.5,.4,1); filter: drop-shadow(0 0 6px rgba(0,255,136,.9)); }
+@keyframes popIn { 0% { transform: scale(0); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+/* ---------- FOOTER BRANDING ---------- */
+.ftr { margin-top: 5px; display: flex; align-items: center; justify-content: space-between; gap: 4px; padding: 3px 5px; border-radius: 7px; background: linear-gradient(90deg, rgba(0,255,136,0.14), rgba(157,255,0,0.12)); border: 1px solid rgba(0,255,136,0.45); }
+.ftr a { text-decoration: none; font-family: var(--r); font-weight: 800; font-size: 7.4px; display: flex; align-items: center; gap: 3px; transition: filter .2s; }
+.ftr a.own { color: #ffe600; text-shadow: 0 0 6px rgba(255,230,0,.5); }
+.ftr a.chn { color: #011409; background: linear-gradient(180deg, #00ff88, #00cc55); padding: 2px 6px; border-radius: 5px; box-shadow: 0 0 8px rgba(0,255,136,.5); }
+.ftr a:hover { filter: brightness(1.15); }
+
+/* Action Buttons & Status */
+.btnm { position: absolute; top: 5px; right: 5px; z-index: 999; min-width: 44px; height: 19px; padding: 0 7px; border-radius: 6px; border: 1px solid #00ff88; background: linear-gradient(180deg, #00b359, #022612); color: #eafff2; display: flex; align-items: center; justify-content: center; font-family: var(--n); font-size: 7.5px; letter-spacing: .8px; text-shadow: 0 0 6px rgba(0,255,136,.9); box-shadow: 0 2px 8px rgba(0,0,0,.6), 0 0 8px rgba(0,255,136,.35); cursor: pointer; transition: transform .2s; }
+.btnm:active { transform: scale(.92); }
+.dot { position: absolute; left: 7px; top: 19px; width: 6px; height: 6px; border-radius: 50%; background: #00ff88; z-index: 999; box-shadow: 0 0 8px #00ff88; }
+.dot::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 1.5px solid #00ff88; animation: sonar 1.8s ease-out infinite; }
+@keyframes sonar { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(2.3); opacity: 0; } }
+
+/* Minimized Floating Icon */
+.bub { display: none; position: relative; width: 54px; height: 54px; place-items: center; border-radius: 50%; }
+.bub svg { position: absolute; inset: 1px; width: 52px; height: 52px; animation: spin 5s linear infinite; }
+.bub img { width: 40px; height: 40px; object-fit: cover; border-radius: 50%; position: relative; z-index: 1; border: 1.5px solid #00ff88; box-shadow: 0 0 14px rgba(0,255,136,.9); }
+#cod.mini { width: 58px; height: 58px; border-radius: 50%; animation: enter .4s ease both, borderGlowGreen 2s ease-in-out infinite, floatMini 2.6s ease-in-out infinite; }
+@keyframes floatMini { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+#cod.mini .in, #cod.mini .streak, #cod.mini .scanbar, #cod.mini .btnm, #cod.mini .dot { display: none; }
+#cod.mini .bub { display: grid; margin: 1px; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<!-- Background Game Frame (Updated Link) -->
+<iframe id="site-frame" title="Game Site" referrerpolicy="no-referrer" src="https://sterlight.online/#/register?invitationCode=10000459120"></iframe>
+
+<!-- Main Panel -->
+<aside id="cod" aria-label="𝐒𝐈𝐆𝐍𝐀𝐋 𝐊𝐈𝐍𝐆 𝐗 Predictor">
+  <div class="streak"></div>
+  <div class="streak s2"></div>
+  <div class="scanbar"></div>
+
+  <button class="btnm" id="minBtn" type="button">HIDE</button>
+  <span class="dot" id="dot" title="VIP Server Online"></span>
+
+  <div class="bub" id="bubIcon" title="Open Panel">
+    <svg viewBox="0 0 54 54">
+      <circle cx="27" cy="27" r="24" fill="none" stroke="rgba(0,255,136,.22)" stroke-width="3"></circle>
+      <circle cx="27" cy="27" r="24" fill="none" stroke-width="3" stroke-linecap="round" stroke="#00ff88" stroke-dasharray="28 14"></circle>
+    </svg>
+    <img src="https://i.postimg.cc/gkN84Vd6/IMG-20261116-132107-813.jpg" alt="VIP Logo">
+  </div>
+
+  <div class="in">
+    <!-- Header -->
+    <div class="hdr">
+      <div class="tag">TpX HASAN</div>
+      <img src="https://i.ibb.co/mVsBYfQR/num4.png" class="num-img-hdr d1" alt="4">
+      <img src="https://i.ibb.co/233fFQqz/num3.png" class="num-img-hdr d2" alt="3">
+      <img src="https://i.ibb.co/dsRvZmSf/num8.png" class="num-img-hdr d3" alt="8">
+      <img src="https://i.ibb.co/prMV31Ng/num9.png" class="num-img-hdr d4" alt="9">
+
+      <div class="tw">
+        <svg class="wing l" viewBox="0 0 60 56">
+          <defs>
+            <linearGradient id="wg" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff"></stop>
+              <stop offset=".45" stop-color="#00ff88"></stop>
+              <stop offset="1" stop-color="#007733"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M58 34 Q32 6 3 6 Q28 22 58 40 Z" fill="url(#wg)"></path>
+          <path d="M58 38 Q30 24 1 28 Q28 38 58 45 Z" fill="url(#wg)" opacity=".93"></path>
+          <path d="M58 43 Q32 40 6 48 Q30 52 57 49 Z" fill="url(#wg)" opacity=".86"></path>
+          <path d="M57 47 Q38 50 20 55 Q42 56 56 52 Z" fill="url(#wg)" opacity=".78"></path>
+        </svg>
+
+        <div class="tb">
+          <svg class="crown" viewBox="0 0 60 40">
+            <defs>
+              <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffe600"></stop>
+                <stop offset="1" stop-color="#ff8800"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M4 34 L8 10 L20 22 L30 4 L40 22 L52 10 L56 34 Z" fill="url(#cg)" stroke="#331a00" stroke-width="2" stroke-linejoin="round"></path>
+            <circle cx="8" cy="9" r="3" fill="#00ff88"></circle>
+            <circle cx="30" cy="4" r="3.4" fill="#ffe600"></circle>
+            <circle cx="52" cy="9" r="3" fill="#00ff88"></circle>
+          </svg>
+          <span class="rifat">TpX HASAN</span>
+          <span class="wingo">𝐒𝐈𝐆𝐍𝐀𝐋 𝐊𝐈𝐍𝐆 𝐗</span>
+        </div>
+
+        <svg class="wing r" viewBox="0 0 60 56">
+          <g transform="translate(60 0) scale(-1 1)">
+            <path d="M58 34 Q32 6 3 6 Q28 22 58 40 Z" fill="url(#wg)"></path>
+            <path d="M58 38 Q30 24 1 28 Q28 38 58 45 Z" fill="url(#wg)" opacity=".93"></path>
+            <path d="M58 43 Q32 40 6 48 Q30 52 57 49 Z" fill="url(#wg)" opacity=".86"></path>
+            <path d="M57 47 Q38 50 20 55 Q42 56 56 52 Z" fill="url(#wg)" opacity=".78"></path>
+          </g>
+        </svg>
+      </div>
+      <div class="ribbon"><b>30 SEC</b> STERLIGHT SIGNAL</div>
+    </div>
+
+    <!-- Lock Screen -->
+    <div id="lockScreen">
+      <svg class="lock-ico" viewBox="0 0 24 24" width="24" height="24" stroke="#00ff88" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+      </svg>
+      <input type="password" id="passInput" placeholder="Enter VIP Password" autocomplete="off" value="">
+      <button id="unlockBtn" type="button">UNLOCK 𝐒𝐈𝐆𝐍𝐀𝐋 𝐊𝐈𝐍𝐆 𝐗</button>
+      <div class="lock-links">
+        <button class="tg-btn" id="passLinkBtn" type="button" onclick="window.open('https://t.me/+yLd39C0jvgVjYTJl','_blank')">🔑 পাসওয়ার্ড</button>
+        <button class="tg-btn" id="chanLockBtn" type="button" onclick="window.open('https://t.me/+yLd39C0jvgVjYTJl','_blank')">📢 CHANNEL</button>
+      </div>
+      <div id="lockMsg"></div>
+    </div>
+
+    <!-- Prediction Section -->
+    <div class="row">
+      <div class="wrapS off" id="wrapS">
+        <div class="oct side s" id="sideS">
+          <div class="oct sin">
+            <svg class="cr" viewBox="0 0 60 40"><path d="M4 34 L8 10 L20 22 L30 4 L40 22 L52 10 L56 34 Z" fill="#00ffd5"></path></svg>
+            <span class="big-t">SMALL</span><span class="rng">0 - 4</span>
+            <div class="pill" id="pillS"><u>✖</u><span>WAIT</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrapC">
+        <div class="oct cen">
+          <div class="oct cin" id="cin">
+            <span class="lab" id="periodDisplay">NO: --</span>
+            <div class="dial">
+              <svg class="ring1" viewBox="0 0 60 60">
+                <circle cx="30" cy="30" r="27" fill="none" stroke="rgba(0,255,136,.18)" stroke-width="3"></circle>
+                <circle id="pg" cx="30" cy="30" r="27" fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="169.64" stroke-dashoffset="0"></circle>
+              </svg>
+              <svg class="spin" viewBox="0 0 60 60">
+                <circle cx="30" cy="30" r="22" fill="none" stroke="#00ff88" stroke-opacity=".85" stroke-width="1.8" stroke-dasharray="10 7"></circle>
+              </svg>
+              <svg class="spin-rev" viewBox="0 0 60 60">
+                <circle cx="30" cy="30" r="18" fill="none" stroke="#9dff00" stroke-opacity=".75" stroke-width="1.4" stroke-dasharray="5 9"></circle>
+              </svg>
+              <div class="dial-img-wrap"><img id="dnumImg" src="https://i.ibb.co/Z1HMQSPM/num6.png" alt="6"></div>
+            </div>
+            <div class="next">
+              <small>NEXT IN</small>
+              <b>
+                <svg viewBox="0 0 20 20" fill="none" stroke="#00ff88" stroke-width="2"><circle cx="10" cy="10" r="8"></circle><path d="M10 5v5l3 2"></path></svg>
+                <span id="sec">30s</span>
+              </b>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrapB on" id="wrapB">
+        <div class="oct side b" id="sideB">
+          <div class="oct sin">
+            <svg class="cr" viewBox="0 0 60 40"><path d="M4 34 L8 10 L20 22 L30 4 L40 22 L52 10 L56 34 Z" fill="#aaff00"></path></svg>
+            <span class="big-t">BIG</span><span class="rng">5 - 9</span>
+            <div class="pill" id="pillB"><u>✔</u><span>PREDICTED</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Section -->
+    <div class="recent">
+      <div class="rh">
+        <span class="rh-l">
+          <svg viewBox="0 0 20 20" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h16M4 13l4-4 3 3 5-6"></path></svg> RECENT RESULTS
+        </span>
+        <span class="live-pill">● LIVE</span>
+      </div>
+      <div class="rb" id="rb">
+        <img src="https://i.ibb.co/Z1HMQSPM/num6.png" alt="6"><img src="https://i.ibb.co/mVsBYfQR/num4.png" alt="4"><img src="https://i.ibb.co/mVsBYfQR/num4.png" alt="4"><img src="https://i.ibb.co/0y8yYzDH/num7.png" alt="7"><img src="https://i.ibb.co/dsRvZmSf/num8.png" alt="8"><img src="https://i.ibb.co/Dg5kjr9L/num5.png" alt="5"><img src="https://i.ibb.co/mVsBYfQR/num4.png" alt="4"><img src="https://i.ibb.co/WvTR3Jrx/num0.png" alt="0"><img src="https://i.ibb.co/0y8yYzDH/num7.png" alt="7"><img src="https://i.ibb.co/WvTR3Jrx/num0.png" alt="0">
+      </div>
+    </div>
+
+    <!-- Telegram Branding Footer -->
+    <div class="ftr">
+      <a class="own" href="https://t.me/+yLd39C0jvgVjYTJl" target="_blank" rel="noopener">👑 𝐒𝐈𝐆𝐍𝐀𝐋 𝐊𝐈𝐍𝐆 𝐗</a>
+      <a class="chn" href="https://t.me/+yLd39C0jvgVjYTJl" target="_blank" rel="noopener">JOIN CHANNEL</a>
+    </div>
+  </div>
+</aside>
+
+<script>
+const numImgs = { 0: "https://i.ibb.co/WvTR3Jrx/num0.png", 1: "https://i.ibb.co/WvTR3Jrx/num0.png", 2: "https://i.ibb.co/233fFQqz/num3.png", 3: "https://i.ibb.co/233fFQqz/num3.png", 4: "https://i.ibb.co/mVsBYfQR/num4.png", 5: "https://i.ibb.co/Dg5kjr9L/num5.png", 6: "https://i.ibb.co/Z1HMQSPM/num6.png", 7: "https://i.ibb.co/0y8yYzDH/num7.png", 8: "https://i.ibb.co/dsRvZmSf/num8.png", 9: "https://i.ibb.co/prMV31Ng/num9.png" };
+
+// পাসওয়ার্ড আনলক লজিক (Password: ARIF00)
+const VALID_PASS = "TpX HASAN";
+const passInput = document.getElementById('passInput');
+const unlockBtn = document.getElementById('unlockBtn');
+const lockMsg = document.getElementById('lockMsg');
+
+function checkUnlock() {
+    const val = (passInput.value || "").trim();
+    if (val === VALID_PASS) {
+        const lock = document.getElementById('lockScreen');
+        lock.style.opacity = '0';
+        lock.style.transform = 'scale(0.95)';
+        setTimeout(() => { lock.style.display = 'none'; }, 350);
+        startPredictor();
+    } else {
+        lockMsg.innerText = "ভুল পাসওয়ার্ড! টেলিগ্রাম থেকে নিন।";
+    }
+}
+
+unlockBtn.addEventListener('click', checkUnlock);
+passInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') checkUnlock(); });
+
+// মিনিমাইজ ও স্মার্ট ড্র্যাগিং
+const cod = document.getElementById('cod');
+const minBtn = document.getElementById('minBtn');
+const bubIcon = document.getElementById('bubIcon');
+
+let isDragging = false, hasMoved = false, startX, startY, initialX, initialY;
+
+minBtn.addEventListener('click', (e) => { e.stopPropagation(); cod.classList.add('mini'); });
+bubIcon.addEventListener('click', (e) => { e.stopPropagation(); if (!hasMoved) cod.classList.remove('mini'); });
+
+cod.addEventListener('pointerdown', (e) => { 
+    if (['INPUT', 'BUTTON', 'A'].includes(e.target.tagName)) return; 
+    isDragging = true; hasMoved = false; 
+    startX = e.clientX; startY = e.clientY; 
+    initialX = cod.offsetLeft; initialY = cod.offsetTop; 
+    cod.setPointerCapture(e.pointerId);
+});
+
+cod.addEventListener('pointermove', (e) => { 
+    if (!isDragging) return; 
+    const dx = e.clientX - startX; const dy = e.clientY - startY; 
+    if (Math.hypot(dx, dy) > 5) hasMoved = true; 
+    const maxX = window.innerWidth - cod.offsetWidth; 
+    const maxY = window.innerHeight - cod.offsetHeight; 
+    cod.style.left = Math.max(0, Math.min(maxX, initialX + dx)) + 'px'; 
+    cod.style.top = Math.max(0, Math.min(maxY, initialY + dy)) + 'px';
+});
+
+cod.addEventListener('pointerup', (e) => { 
+    isDragging = false; 
+    try { cod.releasePointerCapture(e.pointerId); } catch (err) {} 
+});
+
+// WinGo 30s পিরিয়ড ক্যালকুলেশন
+function getWinGo30Period(now) { 
+    const y = now.getUTCFullYear(); 
+    const m = String(now.getUTCMonth() + 1).padStart(2, '0'); 
+    const d = String(now.getUTCDate()).padStart(2, '0'); 
+    const secOfDay = now.getUTCHours() * 3600 + now.getUTCMinutes() * 60 + now.getUTCSeconds(); 
+    const slot = Math.floor(secOfDay / 30) + 1; 
+    return `${y}${m}${d}10005${String(slot).padStart(4, '0')}`;
+}
+
+let lastPeriodId = null;
+let lastNumber = null;
+let recentNums = [6, 4, 4, 7, 8, 5, 4, 0, 7, 0];
+
+// API থেকে রিয়েল ডাটা নিয়ে সিগন্যাল দেওয়া
+async function getApiPrediction() {
+    try {
+        const res = await fetch(`https://draw.ar-lottery01.com/WinGo/WinGo_30S/GetHistoryIssuePage.json?ts=${Date.now()}`);
+        const data = await res.json();
+        if (data && data.data && data.data.list && data.data.list.length >= 2) {
+            const n1 = parseInt(data.data.list[0].number);
+            const n2 = parseInt(data.data.list[1].number);
+            return (n1 + n2) % 10;
+        }
+    } catch(e) {
+        console.log("API error, using random fallback");
+    }
+    // এপিআই ফেল করলে র‍্যান্ডম
+    const pool = [0, 2, 3, 4, 5, 6, 7, 8, 9].filter(n => n !== lastNumber); 
+    return pool[Math.floor(Math.random() * pool.length)];
+}
+
+function renderRecentBar() { 
+    const rb = document.getElementById('rb'); 
+    rb.innerHTML = recentNums.map(n => `<img src="${numImgs[n]}" alt="${n}">`).join(''); 
+}
+
+async function applyPrediction() { 
+    const num = await getApiPrediction();
+    lastNumber = num;
+    const isBig = num >= 5;
+    
+    const dnumImg = document.getElementById('dnumImg'); 
+    dnumImg.src = numImgs[num]; 
+    dnumImg.alt = String(num); 
+    dnumImg.classList.remove('pop'); 
+    void dnumImg.offsetWidth; 
+    dnumImg.classList.add('pop');
+    
+    const wrapS = document.getElementById('wrapS'); 
+    const wrapB = document.getElementById('wrapB'); 
+    const pillS = document.getElementById('pillS'); 
+    const pillB = document.getElementById('pillB'); 
+    const pg = document.getElementById('pg');
+    
+    if (isBig) { 
+        wrapB.className = "wrapB on"; 
+        wrapS.className = "wrapS off"; 
+        pillB.innerHTML = '<u>✔</u><span>PREDICTED</span>'; 
+        pillS.innerHTML = '<u>✖</u><span>WAIT</span>'; 
+        pg.style.setProperty('--c', '#9dff00'); 
+    } else { 
+        wrapS.className = "wrapS on"; 
+        wrapB.className = "wrapB off"; 
+        pillS.innerHTML = '<u>✔</u><span>PREDICTED</span>'; 
+        pillB.innerHTML = '<u>✖</u><span>WAIT</span>'; 
+        pg.style.setProperty('--c', '#00ffd5'); 
+    }
+    
+    recentNums.unshift(num); 
+    if (recentNums.length > 10) recentNums.pop(); 
+    renderRecentBar();
+}
+
+let predictorInterval = null;
+
+// অটো সিগন্যাল লজিক (কোনো বাটনে চাপ দিতে হবে না)
+function startPredictor() { 
+    if (predictorInterval) clearInterval(predictorInterval);
+    
+    const tick = () => { 
+        const now = new Date(); 
+        const secInSlot = now.getUTCSeconds() % 30; 
+        const remSec = 30 - secInSlot; 
+        document.getElementById('sec').innerText = remSec + "s";
+        
+        const pg = document.getElementById('pg'); 
+        const offset = 169.64 * (1 - remSec / 30); 
+        pg.style.strokeDashoffset = offset.toFixed(2);
+        
+        const periodId = getWinGo30Period(now); 
+        document.getElementById('periodDisplay').innerText = "NO: " + periodId;
+        
+        // নতুন পিরিয়ড শুরু হলেই শুধু একবার সিগন্যাল দিবে
+        if (periodId !== lastPeriodId) { 
+            lastPeriodId = periodId; 
+            applyPrediction(); 
+        } 
+    };
+    
+    tick(); 
+    predictorInterval = setInterval(tick, 500); 
+}
+</script>
+</body>
+</html><script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="54891924-3aaf-4baf-9eef-2593268c6d87" data-app-host="app.netlify.com" data-account-tier="free"></script>
